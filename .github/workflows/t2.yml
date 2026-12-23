@@ -1,0 +1,10 @@
+name: T2
+on:
+  pull_request:
+    types: [opened]
+  workflow_dispatch:
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
