@@ -1,0 +1,7 @@
+name: W1
+on: pull_request_target
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi

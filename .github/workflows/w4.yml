@@ -1,0 +1,10 @@
+name: W4
+on:
+  pull_request_target:
+    types: [opened]
+    branches: [main]
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hi
